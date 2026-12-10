@@ -22,8 +22,8 @@
    $("step-label").textContent="2 из 3";$("step-progress").style.width="66%";renderCreator();
   }catch(err){$("register-error").textContent=err.message;b.disabled=false;}
  });
- $("enter-world").addEventListener("click",async()=>{
-  const b=$("enter-world");b.disabled=true;$("finish-error").textContent="";
+ $("finish-registration").addEventListener("click",async()=>{
+  const b=$("finish-registration");b.disabled=true;$("finish-error").textContent="";
   try{
    await ensureCharacter();
    modal("register",false);
